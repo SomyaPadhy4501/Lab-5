@@ -1,0 +1,7 @@
+fastf1>=3.4.0
+joblib
+scikit-learn
+pandas
+fastapi
+uvicorn
+pydantic
